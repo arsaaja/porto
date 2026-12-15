@@ -1,43 +1,497 @@
 <!doctype html>
 <html lang="id">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Arsa Danendra | Portofolio Developer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arsa Danendra | Full Stack Developer &amp; IoT Enthusiast</title>
+    <meta
+      name="description"
+      content="Portofolio Arsa Danendra, mahasiswa D3 Teknologi Informasi Universitas Brawijaya. Full Stack Developer (Laravel, Flutter, JavaScript) dan IoT Enthusiast (ESP32)."
+    />
+    <meta name="theme-color" content="#d8d1c2" />
+    <meta property="og:title" content="Arsa Danendra | Full Stack Developer &amp; IoT Enthusiast" />
+    <meta property="og:description" content="Laravel, Flutter, JavaScript, dan IoT berbasis ESP32." />
+    <meta property="og:image" content="assets/images/hero-esp32.webp" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23d8d1c2'/%3E%3Crect x='5' y='6' width='22' height='16' rx='2' fill='%23111311'/%3E%3Ctext x='16' y='18' font-family='monospace' font-size='9' fill='%2387f5a4' text-anchor='middle'%3EAD%3C/text%3E%3Crect x='8' y='25' width='5' height='3' fill='%23e3664f'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Special+Elite&family=VT323&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
-
   <body>
-    <!-- Komponen Modular (Analog OOP HTML) -->
-    <include src="includes/header.html"></include>
-    <include src="includes/hero.html"></include>
-    <include src="includes/projects.html"></include>
-    <include src="includes/skills.html"></include>
-    <include src="includes/certifications.html"></include>
-    <include src="includes/footer.html"></include>
+    <a class="skip-link" href="#beranda">Lewati ke konten</a>
+
+    <!-- ========== NAVIGASI ========== -->
+    <header class="topbar" id="top">
+      <div class="topbar-inner">
+        <a href="#beranda" class="nameplate" aria-label="Arsa Danendra, ke beranda">
+          <span class="screw" aria-hidden="true"></span>
+          <span class="nameplate-text">
+            <strong>ARSA DANENDRA</strong>
+            <small>UNIT AD-01 / PORTOFOLIO</small>
+          </span>
+          <span class="screw" aria-hidden="true"></span>
+        </a>
+
+        <button
+          class="key menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-label">MENU</span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+          <a class="key" href="#beranda">Beranda</a>
+          <a class="key" href="#portofolio">Portofolio</a>
+          <a class="key" href="#keahlian">Keahlian</a>
+          <a class="key" href="#sertifikat">Sertifikat</a>
+          <a class="key key-red" href="#kontak">Hubungi Saya</a>
+        </nav>
+
+        <div class="topbar-status" aria-hidden="true">
+          <span class="led led-green"></span>
+          <span class="status-text">PWR</span>
+          <span class="clock" id="clock">--:--</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section class="hero" id="beranda">
+        <div class="console">
+          <!-- Reel-to-reel -->
+          <div class="reel-deck" aria-hidden="true">
+            <div class="reel"><span></span></div>
+            <div class="tape-path"></div>
+            <div class="reel reel-b"><span></span></div>
+            <div class="deck-knobs">
+              <i class="knob"></i><i class="knob"></i><i class="knob"></i>
+            </div>
+          </div>
+
+          <div class="console-body">
+            <!-- CRT utama -->
+            <div class="crt-housing hero-crt">
+              <div class="crt">
+                <div class="crt-content">
+                  <p class="crt-line dim">unit AD-01 / status 0 / boot ok</p>
+                  <p class="crt-line">
+                    <span class="prompt">&gt;</span> whoami
+                  </p>
+                  <h1 class="hero-title">
+                    <span class="hero-name">Arsa Danendra</span>
+                    <span class="hero-role">Full Stack Developer &amp;</span>
+                    <span class="hero-role accent">IoT Enthusiast</span>
+                  </h1>
+                  <p class="hero-desc">
+                    Mahasiswa D3 Teknologi Informasi Universitas Brawijaya dengan
+                    spesialisasi di bidang Web, Mobile, &amp; IoT Development.
+                    Menggunakan Laravel, Flutter, dan JavaScript, saya membangun
+                    RESTful API yang solid dan mengintegrasikannya dengan hardware
+                    berbasis ESP32. Fokus saya adalah menciptakan sistem modern yang
+                    terstruktur dari ujung database hingga perangkat keras.
+                  </p>
+                  <p class="crt-line">
+                    <span class="prompt">&gt;</span> <span class="cursor" aria-hidden="true"></span>
+                  </p>
+                </div>
+              </div>
+              <span class="housing-label">MONITOR 01</span>
+            </div>
+
+            <!-- Panel samping -->
+            <div class="side-panel">
+              <div class="status-row">
+                <span class="led led-green blink"></span>
+                <span>Terbuka untuk Magang &amp; Kolaborasi</span>
+              </div>
+
+              <div class="mini-crt">
+                <img
+                  src="assets/images/hero-esp32.webp"
+                  alt="Papan ESP32 yang dipakai di proyek IoT"
+                />
+                <span class="mini-crt-tag">CAM-01 · ESP32</span>
+              </div>
+
+              <div class="toggle-bank" aria-hidden="true">
+                <span class="toggle on"></span>
+                <span class="toggle on"></span>
+                <span class="toggle"></span>
+                <span class="toggle on"></span>
+              </div>
+              <p class="toggle-caption" aria-hidden="true">LARAVEL · FLUTTER · IOT · JS</p>
+
+              <div class="cta-row">
+                <a href="#portofolio" class="btn btn-red">Lihat Portofolio &rarr;</a>
+                <a href="#kontak" class="btn">Kontak</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel bawah -->
+          <div class="console-deck" aria-hidden="true">
+            <div class="keypad">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="rocker-bank">
+              <i class="rocker"></i><i class="rocker"></i><i class="rocker on"></i>
+              <i class="rocker"></i><i class="rocker on"></i>
+            </div>
+            <div class="meters">
+              <div class="meter"><span class="needle"></span></div>
+              <div class="meter"><span class="needle n2"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PORTOFOLIO ========== -->
+      <section class="section" id="portofolio">
+        <div class="section-head">
+          <span class="section-code">CH-01</span>
+          <h2>Proyek Terpilih</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="project-grid">
+          <article class="module project">
+            <a
+              class="project-link"
+              href="https://github.com/arsaaja/cocaine-cc.git"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="crt-housing">
+                <div class="crt crt-image">
+                  <img
+                    src="assets/images/project-cocalne.webp"
+                    alt="Tampilan proyek Sistem CoCalne"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="module-body">
+                <div class="tags">
+                  <span class="tag">IoT</span><span class="tag">Laravel</span>
+                </div>
+                <h3>Sistem CoCalne</h3>
+                <p>
+                  Project manager, melakukan integrasi hardware ESP32, RFID, dan
+                  sensor warna dengan Laravel REST API untuk pemrosesan data
+                  transaksi real-time secara efisien.
+                </p>
+                <div class="printout">
+                  <strong>Role / Jobdesc</strong>
+                  Merancang skema sirkuit mikrokontroler, memprogram modul RFID
+                  &amp; sensor warna, serta membangun REST API Laravel untuk
+                  sinkronisasi data.
+                </div>
+                <span class="open-label">Buka di GitHub &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="module project">
+            <a
+              class="project-link"
+              href="https://deteksi-buah-segar-ai.vercel.app/"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="crt-housing">
+                <div class="crt crt-image">
+                  <img
+                    src="assets/images/project-ai-fruit.webp"
+                    alt="Tampilan aplikasi AI Fruit Freshness Detector"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="module-body">
+                <div class="tags">
+                  <span class="tag">Artificial Intelligence</span>
+                  <span class="tag">Machine Learning</span>
+                  <span class="tag">Vercel</span>
+                </div>
+                <h3>AI Fruit Freshness Detector</h3>
+                <p>
+                  Aplikasi web interaktif berbasis Computer Vision untuk
+                  mendeteksi tingkat kesegaran buah secara otomatis dan real-time
+                  lewat analisis gambar.
+                </p>
+                <div class="printout">
+                  <strong>Role / Jobdesc</strong>
+                  Melakukan pengumpulan dan anotasi dataset gambar buah,
+                  mengonfigurasi arsitektur model Computer Vision, serta
+                  melakukan training AI untuk mencapai akurasi optimal dalam
+                  mendeteksi kesegaran buah.
+                </div>
+                <span class="open-label">Buka demo &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="module project">
+            <a
+              class="project-link"
+              href="https://brl-fashion-production.up.railway.app/login"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="crt-housing">
+                <div class="crt crt-image">
+                  <img
+                    src="assets/images/project-brl-fashion.webp"
+                    alt="Tampilan website BRL Fashion"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="module-body">
+                <div class="tags">
+                  <span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Web Dev</span>
+                </div>
+                <h3>BRL Fashion</h3>
+                <p>
+                  Pengembangan website toko dan katalog digital berbasis web
+                  untuk menampilkan serta mengelola produk brand BRL secara
+                  sistematis.
+                </p>
+                <div class="printout">
+                  <strong>Role / Jobdesc</strong>
+                  Bertanggung jawab di bagian Backend untuk merancang relasi
+                  database (produk, kategori, user) serta membangun fungsi CRUD
+                  untuk manajemen data toko.
+                </div>
+                <span class="open-label">Buka demo &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="module project">
+            <a
+              class="project-link"
+              href="https://laprona.netlify.app/login.html"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="crt-housing">
+                <div class="crt crt-image">
+                  <img
+                    src="assets/images/project-laprona.webp"
+                    alt="Tampilan platform LA PRONA"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="module-body">
+                <div class="tags">
+                  <span class="tag">PHP Native</span><span class="tag">MySQL</span><span class="tag">Web Dev</span>
+                </div>
+                <h3>LA PRONA (Latihan PR Online)</h3>
+                <p>
+                  Platform sistem informasi akademik interaktif bagi siswa untuk
+                  memantau tugas sekolah secara real-time, menyaring komponen
+                  berdasarkan subjek mata pelajaran, serta melihat performa
+                  peringkat kelas secara dinamis.
+                </p>
+                <div class="printout">
+                  <strong>Role / Jobdesc</strong>
+                  Fullstack Developer. Merancang relasi database multi-tabel
+                  (user, siswa, tugas, penilaian), membangun sistem autentikasi
+                  &amp; kontrol sesi, mengimplementasikan query kompleks untuk
+                  kalkulasi peringkat (ranking), serta membuat fitur pencarian
+                  tugas yang aman dari SQL injection.
+                </div>
+                <span class="open-label">Buka demo &rarr;</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========== KEAHLIAN ========== -->
+      <section class="section" id="keahlian">
+        <div class="section-head">
+          <span class="section-code">CH-02</span>
+          <h2>Keahlian Teknis</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="skill-grid">
+          <div class="module skill-module">
+            <div class="crt-housing">
+              <div class="crt crt-text">
+                <p class="crt-heading">&gt; BACKEND &amp; FRAMEWORK</p>
+                <ul class="crt-list">
+                  <li>PHP</li>
+                  <li>Laravel</li>
+                  <li>RESTful API</li>
+                  <li>MVC Architecture</li>
+                </ul>
+              </div>
+            </div>
+            <div class="keycaps">
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="" width="18" height="18" />PHP</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" width="18" height="18" />Laravel</span>
+              <span class="keycap">REST API</span>
+              <span class="keycap">MVC</span>
+            </div>
+          </div>
+
+          <div class="module skill-module">
+            <div class="crt-housing">
+              <div class="crt crt-text">
+                <p class="crt-heading">&gt; DATABASE</p>
+                <ul class="crt-list">
+                  <li>MySQL</li>
+                  <li>SQLite</li>
+                </ul>
+              </div>
+            </div>
+            <div class="keycaps">
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="" width="18" height="18" />MySQL</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="" width="18" height="18" />SQLite</span>
+            </div>
+          </div>
+
+          <div class="module skill-module">
+            <div class="crt-housing">
+              <div class="crt crt-text">
+                <p class="crt-heading">&gt; HARDWARE &amp; IOT</p>
+                <ul class="crt-list">
+                  <li>ESP32</li>
+                  <li>Arduino</li>
+                  <li>Sensor Integration</li>
+                  <li>Microcontrollers</li>
+                </ul>
+              </div>
+            </div>
+            <div class="keycaps">
+              <span class="keycap">ESP32</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="" width="18" height="18" />Arduino</span>
+              <span class="keycap">Sensor</span>
+              <span class="keycap">MCU</span>
+            </div>
+          </div>
+
+          <div class="module skill-module">
+            <div class="crt-housing">
+              <div class="crt crt-text">
+                <p class="crt-heading">&gt; TOOLS &amp; OS</p>
+                <ul class="crt-list">
+                  <li>Git</li>
+                  <li>Postman</li>
+                  <li>Linux Mint</li>
+                  <li>Windows</li>
+                </ul>
+              </div>
+            </div>
+            <div class="keycaps">
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" width="18" height="18" />Git</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="" width="18" height="18" />Postman</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="" width="18" height="18" />Linux</span>
+              <span class="keycap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" alt="" width="18" height="18" />Windows</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SERTIFIKAT ==========
+           Catatan: isi kartu di bawah masih sama dengan versi sebelumnya
+           dan belum dicek ulang. Ganti dengan sertifikat asli nanti. -->
+      <section class="section" id="sertifikat">
+        <div class="section-head">
+          <span class="section-code">CH-03</span>
+          <h2>Sertifikat</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cassette">
+            <div class="cassette-window">
+              <img src="assets/images/cert-java-dicoding.webp" alt="Sertifikat Junior Web Developer" loading="lazy" />
+            </div>
+            <div class="cassette-label">
+              <h3>Junior Web Developer</h3>
+              <p>BNSP - Indonesia</p>
+            </div>
+            <div class="cassette-holes" aria-hidden="true"><i></i><i></i></div>
+          </article>
+
+          <article class="cassette">
+            <div class="cassette-window">
+              <img src="assets/images/project-laprona.webp" alt="Sertifikat Huawei IoT Expert" loading="lazy" />
+            </div>
+            <div class="cassette-label">
+              <h3>Huawei IoT Expert</h3>
+              <p>Huawei Academy</p>
+            </div>
+            <div class="cassette-holes" aria-hidden="true"><i></i><i></i></div>
+          </article>
+
+          <article class="cassette">
+            <div class="cassette-window">
+              <img src="assets/images/cert-JS-dicoding.webp" alt="Sertifikat Laravel Backend Expert" loading="lazy" />
+            </div>
+            <div class="cassette-label">
+              <h3>Laravel Backend Expert</h3>
+              <p>Global Tech Institute</p>
+            </div>
+            <div class="cassette-holes" aria-hidden="true"><i></i><i></i></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER / KONTAK ========== -->
+    <footer class="footer" id="kontak">
+      <div class="module footer-panel">
+        <div class="footer-left">
+          <div class="crt-housing">
+            <div class="crt crt-text">
+              <p class="crt-heading">&gt; TRANSMISI TERBUKA</p>
+              <p class="footer-msg">
+                Tertarik kerja bareng, ajak magang, atau sekadar ngobrol soal
+                Laravel &amp; IoT? Tekan salah satu tombol di panel.
+              </p>
+              <p class="crt-line"><span class="prompt">&gt;</span> <span class="cursor" aria-hidden="true"></span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <p class="panel-label">Saluran Kontak</p>
+          <div class="contact-buttons">
+            <a class="btn" href="https://github.com/arsaaja" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/arsadanendra" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-red" href="mailto:marsadanendra@gmail.com">Email</a>
+            <a class="btn btn-green" href="https://wa.me/6281936184555" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="meters" aria-hidden="true">
+            <div class="meter"><span class="needle"></span></div>
+            <div class="meter"><span class="needle n2"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Arsa Danendra</span>
+        <span>UNIT AD-01 · SEMUA SISTEM NORMAL</span>
+      </div>
+    </footer>
 
     <script src="assets/js/script.js"></script>
-
-    <!-- Robot Pemuat Komponen Otomatis (Biar Gak Blank) -->
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        document.querySelectorAll("include").forEach((el) => {
-          const filePath = el.getAttribute("src");
-          if (filePath) {
-            fetch(filePath)
-              .then((response) => {
-                if (!response.ok) throw new Error("File tidak ditemukan");
-                return response.text();
-              })
-              .then((data) => {
-                // Mengganti tag <include> dengan isi HTML aslinya
-                el.insertAdjacentHTML("beforebegin", data);
-                el.remove();
-              })
-              .catch((err) => console.error("Gagal memuat " + filePath, err));
-          }
-        });
-      });
-    </script>
   </body>
 </html>
